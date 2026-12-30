@@ -12,7 +12,7 @@ public record FikaConfigServer
     public FikaWebhookConfig Webhook { get; set; } = new();
 
     [JsonPropertyName("allowItemSending")]
-    public bool AllowItemSending { get; set; } = true;
+    public bool AllowItemSending { get; set; } = false;
 
     [JsonPropertyName("itemSendingStorageTime")]
     public int ItemSendingStorageTime { get; set; } = 7;
@@ -21,16 +21,16 @@ public record FikaConfigServer
     public bool SentItemsLoseFIR { get; set; } = true;
 
     [JsonPropertyName("launcherListAllProfiles")]
-    public bool LauncherListAllProfiles { get; set; } = true;
+    public bool LauncherListAllProfiles { get; set; } = false;
 
     [JsonPropertyName("sessionTimeout")]
     public int SessionTimeout { get; set; } = 5;
 
     [JsonPropertyName("showDevProfile")]
-    public bool ShowDevProfile { get; set; } = true;
+    public bool ShowDevProfile { get; set; } = false;
 
     [JsonPropertyName("showNonStandardProfile")]
-    public bool ShowNonStandardProfile { get; set; } = true;
+    public bool ShowNonStandardProfile { get; set; } = false;
 
     [JsonPropertyName("logClientModsInConsole")]
     public bool LogClientModsInConsole { get; set; } = false;

@@ -8,7 +8,7 @@ public record FikaConfigServer
     public FikaSPTServerConfig SPT { get; set; } = new();
 
     [JsonPropertyName("allowItemSending")]
-    public bool AllowItemSending { get; set; } = true;
+    public bool AllowItemSending { get; set; } = false;
 
     [JsonPropertyName("itemSendingStorageTime")]
     public int ItemSendingStorageTime { get; set; } = 7;

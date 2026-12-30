@@ -23,7 +23,7 @@ public record FikaConfigClient
     public string[] BlacklistedItems { get; set; } = [];
 
     [JsonPropertyName("forceSaveOnDeath")]
-    public bool ForceSaveOnDeath { get; set; }
+    public bool ForceSaveOnDeath { get; set; } = true;
 
     [JsonPropertyName("mods")]
     public FikaConfigClientMods Mods { get; set; } = new();
@@ -35,7 +35,7 @@ public record FikaConfigClient
     public bool SharedQuestProgression { get; set; }
 
     [JsonPropertyName("canEditRaidSettings")]
-    public bool CanEditRaidSettings { get; set; } = true;
+    public bool CanEditRaidSettings { get; set; } = false;
 
     [JsonPropertyName("enableTransits")]
     public bool EnableTransits { get; set; } = true;
@@ -44,7 +44,7 @@ public record FikaConfigClient
     public bool AnyoneCanStartRaid { get; set; }
 
     [JsonPropertyName("allowNamePlates")]
-    public bool AllowNamePlates { get; set; } = true;
+    public bool AllowNamePlates { get; set; } = false;
 }
 
 public record FikaConfigClientMods
